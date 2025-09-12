@@ -1,0 +1,168 @@
+/* ==============================================
+   AU National Old Bird Hall of Fame - CSS Styles
+   Checkpoints 2-6 Implementation
+   ============================================== */
+
+/* Checkpoint 2: Typography and Links */
+p {
+    padding-top: 15px;
+}
+
+a {
+    font-size: 16px;
+    color: #C12258; /* Dark red color that passes WAVE contrast test */
+    text-decoration: wavy underline;
+}
+
+*:focus {
+    outline: none; /* Remove default focus outline */
+    border: 6px dashed #417243;
+}
+
+h1 {
+    text-align: center;
+    line-height: 2; /* Double-space using line-height */
+    font-family: 'Syncopate', sans-serif; /* Google Font with fallback */
+}
+
+/* Checkpoint 3: Background */
+body {
+    background-color: #DDDDDD; /* Fallback background color */
+    background-image: url('../images/pigeon-background.jpg'); /* Note the ../ */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Checkpoint 4: Table Styling */
+table td, 
+table th {
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 10px;
+}
+
+/* 2. Column headers */
+thead th {
+    min-width: 125px;
+    padding: 10px;
+    color: white;
+    text-transform: uppercase;
+    background-color: #7e0820;
+    text-align: center;
+}
+
+/* 3. Row headers - consistent 2px border */
+tbody th {
+    border-bottom: 2px solid black;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #D1D1D1;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: transparent;
+}
+
+tbody tr:hover {
+    background-color: rgba(126, 8, 32, 0.25) !important;
+}
+
+/* Checkpoint 5: Advanced Table Borders */
+
+table {
+    border-spacing: 0px;
+    border-right: 2px solid #000000;
+    margin: 0 auto;  
+    border-radius: 20px;  
+    overflow: hidden;  
+}
+
+/* Top-left corner */
+thead tr:first-child th:first-child {
+    border-top-left-radius: 20px;
+}
+
+/* Top-right corner */
+thead tr:first-child th:last-child {
+    border-top-right-radius: 20px;
+}
+
+/* Bottom-left corner */
+tbody tr:last-child th:first-child {
+    border-bottom-left-radius: 20px;
+}
+
+/* Bottom-right corner */
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 20px;
+}
+
+
+table {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+caption {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+/* Legend styling */
+.legend {
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.legend summary {
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.legend ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.legend li {
+    margin-bottom: 5px;
+}
+
+.legend code {
+    background-color: #f4f4f4;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: monospace;
+    border: 1px solid #ddd;
+}
+
+/* Data citation styling */
+.datacite {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-style: italic;
+    text-align: center;
+}
+
+footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #7e0820;
+}
+
+footer p {
+    margin: 0;
+    padding-top: 0; 
+}
